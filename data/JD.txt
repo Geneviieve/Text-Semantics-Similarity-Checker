@@ -1,0 +1,41 @@
+Full-Stack Software Engineer
+
+Perusahaan: PT. Koneksi Digital Indonesia
+Lokasi: Jakarta, Indonesia
+Tipe Pekerjaan: Full-time, Hybrid
+
+Tentang Perusahaan:
+PT. Koneksi Digital Indonesia adalah perusahaan SaaS (Software as a Service) yang berkembang pesat dan berfokus pada penyediaan solusi analisis data untuk industri e-commerce di Asia Tenggara. Kami percaya pada kekuatan data untuk mendorong keputusan bisnis. Kami membangun lingkungan kerja yang kolaboratif, inovatif, dan memberikan ruang bagi setiap anggota tim untuk bertumbuh.
+
+Deskripsi Posisi:
+Kami mencari seorang Full-Stack Software Engineer yang berpengalaman dan bersemangat untuk bergabung dengan tim produk inti kami. Anda akan bertanggung jawab untuk merancang, mengembangkan, dan memelihara platform utama kami dari sisi client hingga server. Posisi ini menawarkan kesempatan untuk bekerja dengan teknologi modern, memecahkan masalah yang menantang, dan memberikan dampak langsung pada ribuan pengguna kami.
+
+Tanggung Jawab Utama:
+
+    Merancang, membangun, dan memelihara aplikasi web yang skalabel dan berperforma tinggi menggunakan React.js, TypeScript, dan Node.js.
+    Mengembangkan dan mengoptimalkan RESTful API yang efisien dan aman untuk mendukung berbagai fitur aplikasi.
+    Menulis kode yang bersih, teruji (testable), dan mudah dipelihara dengan menerapkan unit testing dan integration testing (misalnya menggunakan Jest).
+    Berkolaborasi secara erat dengan Product Manager, UI/UX Designer, dan engineer lainnya dalam lingkungan kerja Agile.
+    Berpartisipasi aktif dalam code review untuk menjaga kualitas dan konsistensi kode.
+    Membantu dalam pengelolaan dan peningkatan proses CI/CD untuk mempercepat siklus rilis produk menggunakan Docker dan Jenkins.
+
+Kualifikasi yang Dibutuhkan:
+
+    Gelar Sarjana (S1) di bidang Ilmu Komputer, Teknik Informatika, atau bidang terkait.
+    Pengalaman kerja profesional minimal 3-5 tahun sebagai Software Engineer atau Full-Stack Developer.
+    Keahlian mendalam pada JavaScript (ES6+), TypeScript, React.js, dan Node.js (dengan framework seperti Express.js).
+    Pengalaman bekerja dengan database NoSQL (seperti MongoDB) dan/atau SQL (seperti PostgreSQL).
+    Mahir menggunakan sistem version control seperti Git.
+    Pemahaman yang kuat tentang prinsip-prinsip pengembangan perangkat lunak dan arsitektur sistem.
+    Pengalaman bekerja dalam metodologi pengembangan Agile/Scrum.
+
+Nilai Tambah (Kualifikasi yang Disukai):
+
+    Pengalaman dengan platform cloud seperti AWS (EC2, S3, Lambda).
+
+    Pengalaman dengan teknologi kontainerisasi seperti Docker.
+
+    Memiliki pemahaman atau pengalaman dalam membangun pipeline CI/CD.
+
+    Memiliki portofolio proyek yang kuat di GitHub.
+
